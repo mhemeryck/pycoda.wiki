@@ -5,6 +5,7 @@ To continue:
   * define and set properties (getters / setters)
   * use those properties in a factory
 * add `BooleanField` to replace some of the existing record fields
+* change defaults for `NumericField`
 * cleanup of record constructors (we should not use these anyway)
 * validators? We do not have these right now:
   * record level: allowed values
