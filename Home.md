@@ -5,8 +5,7 @@ To continue:
   * define and set properties (getters / setters)
   * use those properties in a factory
 * add `BooleanField` to replace some of the existing record fields
-* change defaults for `NumericField`
-* cleanup of record constructors (we should not use these anyway)
+* cleanup of record constructors (we _should_ ~not~ use these anyway: factories use these)
 * validators? We do not have these right now:
   * record level: allowed values
   * coda-level: consistency between records, correct order preserved, ...
